@@ -53,7 +53,7 @@ Some people have trouble operating in settings where everything is not clear-cut
 
 ### Environment
 
-Even under the most ideal circumstances nature is quite formidable. In survival, you will have to contend with the stressors of weather, terrain, and the variety of creatures inhabiting an area. Extreme temperatures, natural disasters, mountains, swamps, deserts, poisonous flora and fauna, predators, and any other harmful animal are just a few of the challenges that you will encounter while working to survive. Depending on how you handle the stress of your environment, your surroundings can be either a source of shelter and reward, or can be extremely hazardous, leading to injury, illness or death.
+Even under the most ideal circumstances nature is quite formidable. In survival, you will have to contend with the stressors of weather, terrain and the variety of creatures inhabiting an area. Extreme temperatures, natural disasters, mountains, swamps, deserts, poisonous flora and fauna, predators and any other harmful animal or insect, are just a few of the challenges that you will encounter while working to survive. Depending on how you handle the stress of your environment, your surroundings can be either a source of shelter and reward or can be extremely hazardous, leading to injury, illness or death.
 
 ### Hunger and Thirst
 
