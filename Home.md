@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### [Introduction](Introduction)
 
 ### [Psychology](Psychology)
@@ -62,3 +63,6 @@ Appendix
 ### [FAQ](FAQ)
 
 ### [Credits](Credits)
+=======
+Welcome to the SurvivalManual wiki!
+>>>>>>> 0b65ab003af551959c7f6bf9769aa229940e80ca
