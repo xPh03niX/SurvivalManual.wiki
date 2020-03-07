@@ -73,13 +73,13 @@ We now have a general knowledge of stress and the stressors common to survival. 
 
 ## NATURAL REACTIONS
 
-Humans have been able to survive many shifts in their environment throughout the centuries. The ability to adapt physically and mentally to a changing world kept us alive while other species around us gradually died off. The same survival mechanisms that kept our ancestors alive can help keep you alive as well! However, the survival mechanisms that can help you can also work against you if you do not understand and anticipate their presence.
+Humans have been able to survive many shifts in their environment throughout the centuries. The ability to adapt physically and mentally to a changing world kept us alive while other species around us gradually died off. The same survival mechanisms that kept our ancestors alive can help keep you alive as well! However, the survival mechanisms that can help you, can also work against you if you do not understand and anticipate their presence.
 
 It is not surprising that the average person will have some psychological reactions in a survival situation. The following paragraphs explain some of the major internal reactions that you or anyone with you might experience with the previously stated survival stressors.
 
 ### FEAR
 
-Fear is our emotional response to dangerous circumstances that we believe have the potential to cause death, injury, or illness. This harm is not just limited to physical damage; the threat to your emotional and mental well-being can generate fear as well. If you are trying to survive, fear can have a positive function if it encourages you to be cautious in situations where recklessness could result in injury. Unfortunately, fear can also immobilize you. It can cause you to become so frightened that you fail to perform activities essential for survival. Most people will have some degree of fear when placed in unfamiliar surroundings under adverse conditions. There is no shame in this! You must train yourself not to be overcome by your fears. Ideally, through realistic training, you can acquire the knowledge and skills needed to increase your confidence and thereby manage your fears.
+Fear is our emotional response to dangerous circumstances that we believe have the potential to cause death, injury, or illness. This harm is not just limited to physical damage; the threat to your emotional and mental well-being can generate fear as well. If you are trying to survive, fear can have a positive function if it encourages you to be cautious in situations where recklessness could result in injury. Unfortunately, fear can also immobilize you. It can cause you to become so frightened that you fail to perform activities essential for survival. Most people will have some degree of fear when placed in unfamiliar surroundings, under adverse conditions. There is no shame in this! You must train yourself not to be overcome by your fears. Ideally, through realistic training, you can acquire the knowledge and skills needed to increase your confidence and thereby manage your fears.
 
 ### ANXIETY
 
