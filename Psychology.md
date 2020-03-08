@@ -113,11 +113,11 @@ You should take the time to discover who you are on the inside. Strengthen your 
 
 ### ANTICIPATE FEARS
 
-Don't pretend that you will have no fears. Begin thinking about what would frighten you the most if forced to survive alone. Train in those areas of concern to you. The goal is not to eliminate the fear, but to build confidence in your ability to function despite your fears.
+Don't pretend that you will have no fears. Begin thinking about what would frighten you the most, if forced to survive alone. Train in those areas of concern to you. The goal is not to eliminate the fear, but to build confidence in your ability to function despite your fears.
 
 ### BE REALISTIC
 
-Don't be afraid to make an honest appraisal of situations. See circumstances as they are, not as you want them to be. Keep your hopes and expectations within the estimate of the situation. When you go into a survival setting with unrealistic expectations you may be laying the groundwork for bitter disappointment. Follow the adage: "Hope for the best, prepare for the worst". It is much easier to adjust to pleasant surprises about your unexpected good fortunes than to be upset by your unexpected harsh circumstances.
+Don't be afraid to make an honest appraisal of situations. See circumstances as they are, not as you want them to be. Keep your hopes and expectations within the estimate of the situation. When you go into a survival setting with unrealistic expectations you may be laying the groundwork for bitter disappointment. Follow the adage: "Hope for the best, prepare for the worst". It is much easier to adjust to pleasant surprises about your unexpected good fortunes, than to be upset by your unexpected harsh circumstances.
 
 ### ADOPT A POSITIVE ATTITUDE
 
