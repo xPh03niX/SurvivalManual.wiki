@@ -125,12 +125,12 @@ Learn to see the potential good in everything. Looking for the good not only boo
 
 ### REMIND YOURSELF OF WHAT IS AT STAKE
 
-Failure to prepare yourself psychologically to cope with survival leads to reactions such as depression, carelessness, inattention, loss of confidence, poor decision making and giving up before the body gives in. Remember that your life and the lives of others who depend on you are at stake.
+Failure to prepare yourself psychologically to cope with survival, leads to reactions such as depression, carelessness, inattention, loss of confidence, poor decision making and giving up before the body gives in. Remember that your life and the lives of others who depend on you are at stake.
 
 ### TRAIN
 
-Begin today to prepare yourself to cope with the rigours of survival. Demonstrating your skills in life will give you the confidence to call upon them should the need arise. Remember: the more realistic the training, the less overwhelming an actual survival setting will be.
+Begin today to prepare yourself to cope with the rigours of survival. Demonstrating your skills in life, will give you the confidence to call upon them should the need arise. Remember: the more realistic the training, the less overwhelming an actual survival setting will be.
 
 ### LEARN STRESS MANAGEMENT TECHNIQUES
 
-People under stress have a potential to panic if they are not well-trained and not prepared psychologically to face whatever the circumstances may be. While you often cannot control the survival circumstances in which you find yourself, it is within your ability to control your response to those circumstances. Learning stress management techniques can significantly enhance your capability to remain calm and focused as you work to keep yourself and others alive. A few good techniques to develop include relaxation skills, time management skills, assertiveness skills, and cognitive restructuring skills (the ability to control how you view a situation). Remember, "the will to survive" can also be considered "the refusal to give up".
+People under stress have a potential to panic if they are not well-trained and not prepared psychologically to face whatever the circumstances may be. While you often cannot control the survival circumstances in which you find yourself, it is within your ability to control your response to those circumstances. Learning stress management techniques can significantly enhance your capability to remain calm and focused, as you work to keep yourself and others alive. A few good techniques to develop include relaxation skills, time management skills, assertiveness skills and cognitive restructuring skills (the ability to control how you view a situation). Remember: "The will to survive, can also be considered the refusal to give up".
