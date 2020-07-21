@@ -150,9 +150,9 @@ To make this tepee, you should:
 * Wrap the canopy around one side of the tripod. The canopy should be of double thickness, as you are wrapping an entire parachute. You need only wrap half of the tripod, as the remainder of the canopy will encircle the tripod in the opposite direction.
 * Construct the entrance by wrapping the folded edges of the canopy around two free-standing poles. You can then place the poles side by side to close the tepee's entrance.
 * Place all extra canopy underneath the tepee poles and inside to create a floor for the shelter.
-* Leave a 30 to 50 cm (12 to 20 inch) opening at the top for ventilation if you intend to have a fire inside the tepee.
+* Leave a 30 to 50 centimeters (12 to 20 inch) opening at the top for ventilation if you intend to have a fire inside the tepee.
 
-You need a 14-gore section (normally) of canopy, stakes, a stout center pole, and an inner core and needle to construct this tepee ([Figure 5-5](#fig5-5)). You cut the suspension lines except for 40 to 45 cm (16 to 18 inch) lengths at the canopy's lower lateral band.
+You need a 14-gore section (normally) of canopy, stakes, a stout center pole, and an inner core and needle to construct this tepee ([Figure 5-5](#fig5-5)). You cut the suspension lines except for 40 to 45 centimeters (16 to 18 inch) lengths at the canopy's lower lateral band.
 
 <a name="fig5-5"></a>![Figure 5-5\. One-Pole Parachute Tepee](fig05-05.png)
 
@@ -243,7 +243,7 @@ This action not only strengthens the wall but makes it more heat reflective.
 Bind the top of the support stakes so that the green logs and dirt will stay in place.
 
 With just a little more effort you can have a drying rack.
-Cut a few 2 cm (3/4 inch) poles long enough to span the distance between the lean-to's horizontal support and the top of the fire reflector wall.
+Cut a few 2 centimeters (3/4 inch) poles long enough to span the distance between the lean-to's horizontal support and the top of the fire reflector wall.
 Lay one end of the poles on the lean-to support and the other end on top of the reflector wall.
 Place and tie smaller sticks across these poles. You now have a place to dry clothes, meat, or fish.
 
@@ -347,7 +347,7 @@ In a sandy area, you should:
 * Anchor one end of the material on top of the mound using sand or other weights.
 * Extend and anchor the other end of the material so it provides the best possible shade.
 
-**NOTE:** If you have enough material, fold it in half and form a 30- to 45-centimeter (12- to 18-inch) airspace between the two halves. This airspace will reduce the temperature under the shelter.
+**NOTE:** If you have enough material, fold it in half and form a 30 to 45 centimeters (12 to 18 inch) airspace between the two halves. This airspace will reduce the temperature under the shelter.
 
 A belowground shelter ([Figure 5-14](#fig5-14)) can reduce the midday heat as much as 16 to 22 degrees C (30 to 40 degrees F). However, building it requires more time and effort than for other shelters. Since your physical effort will make you sweat more and increase dehydration, construct it before the heat of the day.
 
