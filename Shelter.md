@@ -82,7 +82,7 @@ To make the lean-to, you should:
 
 * Tie off the hood of the poncho. Pull the drawstring tight, roll the hood longways, fold it into thirds, and tie it off with the drawstring.
 * Cut the rope in half. On one long side of the poncho, tie half of the rope to the corner grommet. Tie the other half to the other corner grommet.
-* Attach a drip stick (about a 10-centimeter [4-inch] stick) to each rope about 2.5 centimeters (about 1 inch) from the grommet. These drip sticks will keep rainwater from running down the ropes into the lean-to. Tying strings (about 10 centimeters [4 inches] long) to each grommet along the poncho's top edge will allow the water to run to and down the line without dripping into the shelter.
+* Attach a drip stick (about a 10 centimeters [4 inch] stick) to each rope about 2.5 centimeters (about 1 inch) from the grommet. These drip sticks will keep rainwater from running down the ropes into the lean-to. Tying strings (about 10 centimeters [4 inches] long) to each grommet along the poncho's top edge will allow the water to run to and down the line without dripping into the shelter.
 * Tie the ropes about waist high on the trees. Use a round turn and two half hitches with a quick-release knot.
 * Spread the poncho and anchor it to the ground, putting sharpened sticks through the grommets and into the ground.
 
@@ -113,14 +113,14 @@ This tent ([Figure 5-2](#fig5-2)) provides a low silhouette. It also protects yo
 To make the tent, you should:
 
 * Tie off the poncho hood in the same way as the poncho lean-to.
-* Tie a 1.5- to 2.5-meter (5- to 8-foot) rope to the center grommet on each side of the poncho.
+* Tie a 1.5 to 2.5 meters (5 to 8 foot) rope to the center grommet on each side of the poncho.
 * Tie the other ends of these ropes at about knee height to two trees 2 to 3 meters (7 to 10 feet) apart and stretch the poncho tight.
 * Draw one side of the poncho tight and secure it to the ground pushing sharpened sticks through the grommets.
 * Follow the same procedure on the other side.
 
 If you need a center support, use the same methods as for the poncho lean-to.
 Another center support is an A-frame set outside but over the center of the tent ([Figure 5-3](#fig5-3)).
-Use two 90- to 120-centimeter-long (12- to 16-foot-long) sticks, one with a forked end, to form the A-frame.
+Use two 90 to 120 centimeters (12 to 16 foot) sticks, one with a forked end, to form the A-frame.
 Tie the hood's drawstring to the A-frame to support the center of the tent.
 
 <a name="fig5-3"></a>![Figure 5-3\. Poncho Tent With A-Frame](fig05-03.png)
@@ -150,9 +150,9 @@ To make this tepee, you should:
 * Wrap the canopy around one side of the tripod. The canopy should be of double thickness, as you are wrapping an entire parachute. You need only wrap half of the tripod, as the remainder of the canopy will encircle the tripod in the opposite direction.
 * Construct the entrance by wrapping the folded edges of the canopy around two free-standing poles. You can then place the poles side by side to close the tepee's entrance.
 * Place all extra canopy underneath the tepee poles and inside to create a floor for the shelter.
-* Leave a 30- to 50-centimeter (12- to 20-inch) opening at the top for ventilation if you intend to have a fire inside the tepee.
+* Leave a 30 to 50 cm (12 to 20 inch) opening at the top for ventilation if you intend to have a fire inside the tepee.
 
-You need a 14-gore section (normally) of canopy, stakes, a stout center pole, and an inner core and needle to construct this tepee ([Figure 5-5](#fig5-5)). You cut the suspension lines except for 40- to 45-centimeter (16- to 18-inch) lengths at the canopy's lower lateral band.
+You need a 14-gore section (normally) of canopy, stakes, a stout center pole, and an inner core and needle to construct this tepee ([Figure 5-5](#fig5-5)). You cut the suspension lines except for 40 to 45 cm (16 to 18 inch) lengths at the canopy's lower lateral band.
 
 <a name="fig5-5"></a>![Figure 5-5\. One-Pole Parachute Tepee](fig05-05.png)
 
@@ -179,9 +179,9 @@ Except for the center pole, you use the same materials for a no-pole parachute t
 
 To make this tepee, you should:
 
-* Tie a line to the top of parachute material with a previously cut suspension line.
+* Tie a line to the top of the parachute material with a previously cut suspension line.
 * Throw the line over a tree limb, and tie it to the tree trunk.
-* Starting at the opposite side from the door, emplace a stake on the scribed 3.5- to 4.3-meter (12- to 14-foot) circle.
+* Starting at the opposite side from the door, emplace a stake on the scribed 3.5 to 4.3 meter (12 to 14 foot) circle.
 * Tie the first line on the lower lateral band.
 * Continue emplacing the stakes and tying the lines to them.
 
@@ -198,11 +198,11 @@ One pole should be about 4.5 meters (15 feet) long and the other two about 3 met
 
 To make this shelter, you should:
 
-* Secure the 4.5-meter (15-foot) pole to the tree at about waist height.
-* Lay the two 3-meter (10-foot) poles on the ground on either side of and in the same direction as the 4.5-meter (15-foot) pole.
-* Lay the folded canopy over the 4.5-meter (15-foot) pole so that about the same amount of material hangs on both sides.
-* Tuck the excess material under the 3-meter (10-foot) poles and spread it on the ground inside to serve as a floor.
-* Stake down or put a spreader between the two 3-meter (10-foot) poles at the shelter's entrance so they will not slide inward.
+* Secure the 4.5 meters (15-foot) pole to the tree at about waist height.
+* Lay the two 3 meters (10-foot) poles on the ground on either side of and in the same direction as the 4.5 meters (15 foot) pole.
+* Lay the folded canopy over the 4.5 meters (15 foot) pole so that about the same amount of material hangs on both sides.
+* Tuck the excess material under the 3 meters (10 foot) poles and spread it on the ground inside to serve as a floor.
+* Stake down or put a spreader between the two 3 meter (10-foot) poles at the shelter's entrance so they will not slide inward.
 * Use any excess material to cover the entrance.
 
 The parachute cloth makes this shelter wind-resistant, and the shelter is small enough that it is easily warmed.
@@ -229,21 +229,21 @@ You will need two trees (or upright poles) about 2 meters (7 feet) apart; one po
 
 To make this lean-to, you should:
 
-* Tie the 2-meter (7-foot) pole to the two trees at waist to chest height. This is the horizontal support. If a standing tree is not available, construct a bipod using Y-shaped sticks or two tripods.
-* Place one end of the beams (3-meter [10-foot] poles) on one side of the horizontal support. As with all lean-to type shelters, be sure to place the lean-to's backside into the wind.
+* Tie the 2 meters (7 foot) pole to the two trees at waist to chest height. This is the horizontal support. If a standing tree is not available, construct a bipod using Y-shaped sticks or two tripods.
+* Place one end of the beams (3 meters [10 foot] poles) on one side of the horizontal support. As with all lean-to type shelters, be sure to place the lean-to's backside into the wind.
 * Crisscross saplings or vines on the beams.
 * Cover the framework with brush, leaves, pine needles, or grass, starting at the bottom and working your way up like shingling.
 * Place straw, leaves, pine needles, or grass inside the shelter for bedding.
 
 In cold weather, add to your lean-to's comfort by building a fire reflector wall ([Figure 5-9](#fig5-9)).
-Drive four 1.5-meter-long (5-foot-long) stakes into the ground to support the wall.
+Drive four 1.5 meter (5 foot) stakes into the ground to support the wall.
 Stack green logs on top of one another between the support stakes.
 Form two rows of stacked logs to create an inner space within the wall that you can fill with dirt.
 This action not only strengthens the wall but makes it more heat reflective.
 Bind the top of the support stakes so that the green logs and dirt will stay in place.
 
 With just a little more effort you can have a drying rack.
-Cut a few 2-centimeter-diameter (3/4-inch-diameter) poles long enough to span the distance between the lean-to's horizontal support and the top of the fire reflector wall.
+Cut a few 2 cm (3/4 inch) poles long enough to span the distance between the lean-to's horizontal support and the top of the fire reflector wall.
 Lay one end of the poles on the lean-to support and the other end on top of the reflector wall.
 Place and tie smaller sticks across these poles. You now have a place to dry clothes, meat, or fish.
 
